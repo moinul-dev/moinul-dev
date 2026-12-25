@@ -1,44 +1,33 @@
-# Hey there, I'm Moinul 👋
+# Hi, I'm Moinul 👋
 
-I'm a tech enthusiast currently building my foundation in **Computer Science & Engineering** with a strong focus on **Cybersecurity** and **Systems Architecture**. 
-
-I love breaking down complex technical problems, understanding how systems work under the hood, and figuring out how to build and secure them effectively.
-
----
-
-### 💭 What I'm Up To
-* 🎓 Studying Computer Technology & CSE concepts, diving deeper into core fundamentals.
-* 🛡️ Exploring network security, ethical hacking fundamentals, and system defenses.
-* 🐍 Writing Python scripts to automate daily tasks and solve logic-heavy problems.
-* 🐧 Spending quality time tweaking Linux setups and playing around with system networking.
-* 📚 Reading through core documentation and strengthening my foundational Data Structures & Algorithms knowledge.
+**I build web apps, landing pages and Python automation.**
+Computer Technology student from Bangladesh · [Moinul Studio](https://moinul-studio.pages.dev)
 
 ---
 
-### 💻 My Tech Toolkit
+## 🚀 Featured Work
 
-While tools change, the fundamentals remain the same. Here are the technologies I actively work and experiment with:
-
-* **Languages:** C, C++, Python, Bash scripting, basic JavaScript.
-* **Systems & Tools:** Linux (Ubuntu/Debian distributions), Git, GitHub, VS Code.
-* **Core Focus:** Network Fundamentals, OS Architecture, Web Application Security.
-
----
-
-### 🧪 Personal Projects & Experiments
-
-Here are a few repositories where I document my learning and code:
-
-1. ⚙️ **[creator_buddy](https://github.com/moinul-dev/creator_buddy)** — Python-based project focusing on automation and core logic development.
-2. 🔒 **Security Labs & Tools** — Personal security scripts and network testing environments.
-3. 🌐 **Web Experiments** — Mini web apps built to study system flow and web authentication.
+| Project | Links |
+|---|---|
+| **StranMeet** | [Live](https://stranmeet.pages.dev) · [Code](https://github.com/moinul-dev/stranmeet) |
+| **Save2Offline** | [Code](https://github.com/moinul-dev/save2offline-web) |
+| **creator_buddy** (Python automation) | [Code](https://github.com/moinul-dev/creator_buddy) |
+| **Moinul Studio** | [Website](https://moinul-studio.pages.dev) |
 
 ---
 
-### 📬 Get In Touch
+## 🛠️ Toolbox
 
-I'm always open to discussing technology, collaborating on open-source projects, or sharing ideas around security and development.
+![Skills](https://skillicons.dev/icons?i=c,cpp,py,js,bash,linux,ubuntu,git,github,vscode)
 
-* 📧 **Email:** moinulislammohabbat723@gmail.com
-* 📍 **Location:** Bangladesh
-* 💬 Feel free to open an issue or pull request in any of my repositories!
+## 🌱 Currently Learning
+
+Cybersecurity · Network fundamentals · OS architecture · Data structures and algorithms
+
+---
+
+## 📬 Get In Touch
+
+Need a landing page or website? [Visit Moinul Studio](https://moinul-studio.pages.dev).
+
+📧 moinulislammohabbat723@gmail.com
