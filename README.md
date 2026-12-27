@@ -31,6 +31,8 @@ I ship live products: AI SEO tools, web scrapers, digital business cards, stream
 
 ## 🛠️ Toolbox
 
+![Skills](https://skillicons.dev/icons?i=c,cpp,py,js,bash,linux,ubuntu,git,github,vscode)
+
 JavaScript · Python · HTML/CSS · Cloudflare Pages & Workers · Supabase · Android · Chrome extensions · AI agents & MCP
 
 ## 📬 Work With Me
