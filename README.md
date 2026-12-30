@@ -20,7 +20,7 @@ I ship live products: AI SEO tools, web scrapers, digital business cards, stream
 | **GolpoReel** | Bangla cartoon story maker with voice, scenes & video export | [Live](https://golporeel.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/golporeel) |
 | **StranMeet** | Free anonymous worldwide 1-on-1 stranger chat, no sign-up | [Live](https://stranmeet.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/stranmeet) |
 | **save2offline** | Universal offline video, reels, photo & MP3 downloader | [Live](https://save2offline.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/save2offline-web) |
-| **ReforgeUI** | AI turns any public website URL into clean HTML & CSS | [Live](https://reforgeui.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/reforgeui) |
+| **Reforge Anything** | AI turns a URL, screenshot or idea into your own website, web app or browser game — blueprint to clean code | [Live](https://reforgeui.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/reforgeui) |
 | **CubeSolve** | Rubik's Cube solver PWA + Android app — scan or paint, step-by-step moves | [Live](https://cubesolve.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/cubesolve) |
 | **ReportForge AI** | Free AI report generator in Bangla & English, PDF/Excel export | [Live](https://reportforge.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/reportforge-ai) |
 | **Vorniq** | A tiny Bangla language model trained from scratch (13.6M parameters) | [Live](https://vorniq.moinulstudio.xyz) · [Code](https://github.com/moinul-dev/moinullm) |
